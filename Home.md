@@ -105,3 +105,9 @@ Generate the report using the provided generator
 Save the report using the saver
 
 Send the report to a provided email address using the sender
+
+https://medium.com/@callista.m.azizah/crows-foot-erd-for-beginners-a-tutorial-1effc8a326c6
+This link would help you to learn about database normalization.
+
+https://www.datacamp.com/tutorial/normalization-in-sql
+This would help to learn how to create ER diagrams
